@@ -1,0 +1,2 @@
+C:\Users\adminlocal\Desktop\Farah\Unity\T-VIR-902-LIL_10\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\adminlocal\Desktop\Farah\Unity\T-VIR-902-LIL_10\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

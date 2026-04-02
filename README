@@ -1,0 +1,47 @@
+# TourTechTwist
+
+## But
+
+Créer une application en Réalité Mixte pour faire des visite guidées d'école.
+
+## Salles
+
+
+### Salle de classe
+
+- Etudiant qui fait un 6/7 et qui se prend un avert
+
+- Salle silence
+
+- Salle avec une présentation de keynote
+
+- Salle une acti et un intervenant
+
+### Bureau
+
+- Pédagos
+
+### Cantine
+
+- Gens en train de manger
+(possibilité de prendre des bouteilles ou autre dans la main)
+
+### Foyer
+
+- Gens qui dorment
+
+- Personne au piano
+
+- Gens qui joue au carte ou à un jeu
+ (faire un chateau de carte avec possiblilité de le faire tomber)
+
+
+### Hub
+
+- Possibilité de prendre un asset 3D dans l'imprimante 3D
+
+## Système
+
+- Scane des pièces
+- Instanciation des marqueurs
+- Afficher les models en fonction des marqueurs
