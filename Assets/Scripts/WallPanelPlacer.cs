@@ -16,9 +16,9 @@ public class WallPanelPlacer : MonoBehaviour
             return;
         }
 
+        // LoadSceneFromDevice est géré par ActiveRoomDetector (singleton)
         MRUK.Instance.RegisterSceneLoadedCallback(OnSceneLoaded);
-        MRUK.Instance.LoadSceneFromDevice();
-        Debug.Log(">>> LoadSceneFromDevice appelé");
+        Debug.Log(">>> Callback enregistré, en attente du chargement de scène");
     }
 
     void OnSceneLoaded()

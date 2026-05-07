@@ -5,8 +5,8 @@ public class RoomDetector : MonoBehaviour
 {
     void Start()
     {
+        // LoadSceneFromDevice est géré par ActiveRoomDetector (singleton)
         MRUK.Instance.RegisterSceneLoadedCallback(OnSceneLoaded);
-        MRUK.Instance.LoadSceneFromDevice();
     }
 
     void OnSceneLoaded()
